@@ -73,7 +73,6 @@ publication_category:
   conferences:
     title: 'Conference Papers'
 
-site_theme               : "default"
 teaser                   :
 breadcrumbs              : false
 words_per_minute         : 160
