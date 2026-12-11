@@ -9,56 +9,35 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+## Education
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* Ph.D. in Computer Science, Hong Kong University of Science and Technology (HKUST), 2024-Present (HKUST NLP Group; supervisor: Professor Junxian He)
+* B.Eng., Shanghai Jiao Tong University (SJTU), 2020-2024 (graduated June 2024; previously advised by Professor Junxian He during undergraduate studies at SJTU)
+* Zhiyuan Honor Scholarship, Shanghai Jiao Tong University
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+## Research Experience
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* February 2025 - Present: Research Intern, MINIMAX
+* June 2024 - September 2024: Research Intern, Tencent WXG (advisor: Zifei Shan)
+* June 2023 - December 2023: Research Intern, Shanghai AI Lab (advisor: Prof. Yu Cheng)
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+## Research Skills and Interests
+
+* Natural language processing
+* Machine learning
+* LLM reasoning and reinforcement learning
+* Hallucination in vision-language models (VLM)
+* LLM truthfulness and interpretability
+
+## Publications
+
+<ul>{% assign sorted_cv_publications = site.publications | sort: "date" | reverse %}{% for post in sorted_cv_publications %}
+  {% include archive-single-cv.html %}
+{% endfor %}</ul>
+
+## Contact
+
+* Email: jliugi@connect.ust.hk
+* GitHub: [Vicent0205](https://github.com/Vicent0205)
+* Google Scholar: [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate)
+* X (Twitter): @junteng88716710
