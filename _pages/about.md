@@ -16,6 +16,7 @@ I am a first-year PhD candidate in Computer Science at the Hong Kong University 
   - Advisor: Professor Junxian He
 - **B.Eng.**, Shanghai Jiao Tong University, 2020–2024
   - Graduated in June 2024
+  - Previously advised by Professor Junxian He during undergraduate studies
 - **Zhiyuan Honor Scholarship**, Shanghai Jiao Tong University
 
 ## Research Experience
@@ -31,7 +32,7 @@ I am a first-year PhD candidate in Computer Science at the Hong Kong University 
 ### 2025
 
 1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**  
-   Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. arXiv, 2025. **First author.**
+   Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. arXiv, 2025. **First author.** GitHub code repository available.
 
 2. **On the Perception Bottleneck of VLMs for Chart Understanding**  
    Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. arXiv, 2025. **First author.** Code repository: Vision4Chart.
